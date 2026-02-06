@@ -1,16 +1,55 @@
-# React + Vite
+# 🎬 TopMovies
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A movie discovery web application built to practice **React** skills and **real-world API integration**.
 
-Currently, two official plugins are available:
+<img width="1029" height="858" alt="image" src="https://github.com/user-attachments/assets/3503b05c-9376-4a17-97fa-044d5f5f4a8f" />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## 💡 About
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+TopMovies is a responsive web app that allows users to browse popular movies and search for specific titles in real-time. This project was developed as a hands-on exercise to master asynchronous data fetching, state management, and modern UI styling.
 
-## Expanding the ESLint configuration
+It utilizes **The Movie Database (TMDB) API** to fetch up-to-date movie data, posters, and ratings.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 Tech Stack
+
+* **React** (Vite) — Component-based UI and state management.
+* **Tailwind CSS** — Modern, utility-first styling for a responsive interface.
+* **TMDB API** — External data source for movie information.
+
+## ✨ Key Features
+
+* **Real-time Search:** Find movies instantly by title.
+* **Dynamic Content:** Fetches the latest popular movies on load.
+* **Responsive Design:** Fully optimized for mobile and desktop screens.
+* **Modern UI:** Dark theme with custom gradients and hover effects.
+* **Error Handling:** graceful error messages and loading states (spinners).
+
+## 🚀 Getting Started
+
+To run this project locally, follow these steps:
+
+1.  **Clone the repository:**
+    ```bash
+    git clone [https://github.com/YOUR_USERNAME/TopMovies.git](https://github.com/YOUR_USERNAME/TopMovies.git)
+    ```
+
+2.  **Install dependencies:**
+    ```bash
+    cd TopMovies
+    npm install
+    ```
+
+3.  **Setup API Key:**
+    Create a `.env` file in the root directory and add your TMDB API key:
+    ```env
+    VITE_API_MOVIE_KEY=your_tmdb_api_key_here
+    ```
+
+4.  **Run the application:**
+    ```bash
+    npm run dev
+    ```
+
+---
+*This project was created for educational purposes.*
